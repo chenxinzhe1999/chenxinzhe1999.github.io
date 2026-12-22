@@ -1,0 +1,508 @@
+<!DOCTYPE html>
+<html lang="en" data-lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Xinzhe Chen (陈鑫哲)</title>
+  <meta name="description" content="Personal academic homepage of Xinzhe Chen (陈鑫哲), Ph.D. Student at IAIR, Xi'an Jiaotong University. Research on Multimodal Spatial Representation, Embodied AI, and Physical AI.">
+  <meta property="og:title" content="Xinzhe Chen (陈鑫哲)">
+  <meta property="og:description" content="Ph.D. Student @ IAIR, XJTU — Multimodal Spatial Representation, Embodied AI, and Physical AI.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://chenxinzhe1999.github.io/">
+  <meta property="og:image" content="https://chenxinzhe1999.github.io/images/profile.jpg">
+  <link rel="canonical" href="https://chenxinzhe1999.github.io/">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%230f766e'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' fill='white' font-family='system-ui,sans-serif' font-size='26' font-weight='700'%3EXC%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script>
+    (function () {
+      try {
+        var params = new URLSearchParams(window.location.search);
+        var urlLang = params.get('lang');
+        var saved = urlLang || localStorage.getItem('site-lang');
+        if (saved === 'zh' || saved === 'en') {
+          document.documentElement.setAttribute('data-lang', saved);
+          document.documentElement.setAttribute('lang', saved === 'zh' ? 'zh-CN' : 'en');
+        }
+      } catch (e) {}
+    })();
+  </script>
+</head>
+<body>
+  <!-- Fixed Frosted Top Navigation Bar -->
+  <header class="topbar">
+    <div class="topbar__inner">
+      <nav id="site-nav" class="site-nav" aria-label="Primary">
+        <ul class="nav-links" id="nav-links">
+          <li>
+            <a href="#about-me">
+              <span class="lang-en">About</span>
+              <span class="lang-zh">关于我</span>
+            </a>
+          </li>
+          <li>
+            <a href="#news">
+              <span class="lang-en">News</span>
+              <span class="lang-zh">动态</span>
+            </a>
+          </li>
+          <li>
+            <a href="#publications">
+              <span class="lang-en">Publications</span>
+              <span class="lang-zh">论文</span>
+            </a>
+          </li>
+          <li>
+            <a href="#education">
+              <span class="lang-en">Education</span>
+              <span class="lang-zh">教育</span>
+            </a>
+          </li>
+          <li>
+            <a href="#honors">
+              <span class="lang-en">Honors</span>
+              <span class="lang-zh">荣誉</span>
+            </a>
+          </li>
+          <li>
+            <a href="#service">
+              <span class="lang-en">Service</span>
+              <span class="lang-zh">服务</span>
+            </a>
+          </li>
+        </ul>
+
+        <div class="nav-actions">
+          <button type="button" class="lang-switch" id="lang-switch" aria-label="Switch language between English and Chinese" title="Switch Language / 切换语言">
+            <span class="lang-switch__pill lang-switch__pill--en">EN</span>
+            <span class="lang-switch__pill lang-switch__pill--zh">中文</span>
+          </button>
+          <button type="button" class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="nav-links">
+            <span></span>
+            <span></span>
+            <span></span>
+          </button>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Main Two-Column Layout -->
+  <div id="top" class="layout-shell">
+    <div id="main" role="main">
+      <!-- Left Sticky Profile Card -->
+      <aside class="sidebar">
+        <div class="profile-card" itemscope itemtype="https://schema.org/Person">
+          <div class="profile-avatar">
+            <img src="images/profile.jpg" alt="Xinzhe Chen (陈鑫哲)" itemprop="image">
+          </div>
+
+          <div class="profile-header">
+            <h2 class="profile-name" itemprop="name">
+              <span class="lang-en">Xinzhe Chen</span>
+              <span class="lang-zh">陈鑫哲</span>
+            </h2>
+            <p class="profile-subname">
+              <span class="lang-en">陈鑫哲</span>
+              <span class="lang-zh">Xinzhe Chen</span>
+            </p>
+            <p class="profile-bio" itemprop="description">Ph.D. Student @ IAIR, XJTU</p>
+          </div>
+
+          <div class="profile-tags" aria-label="Research topics">
+            <span class="lang-en">Embodied AI</span>
+            <span class="lang-zh">具身智能</span>
+            <span class="lang-en">Physical AI</span>
+            <span class="lang-zh">Physical AI</span>
+            <span class="lang-en">3D Spatial AI</span>
+            <span class="lang-zh">三维空间表征</span>
+          </div>
+
+          <div class="profile-divider"></div>
+
+          <ul class="profile-meta">
+            <li>
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg>
+              <span class="lang-en">Xi'an, China</span>
+              <span class="lang-zh">中国 · 西安</span>
+            </li>
+            <li>
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 3 2 8l10 5 8-4v6h2V8L12 3zm-6 8.18V16c0 2.21 2.69 4 6 4s6-1.79 6-4v-4.82l-6 3-6-3z"/></svg>
+              <span class="lang-en">IAIR, XJTU</span>
+              <span class="lang-zh">西安交通大学 IAIR</span>
+            </li>
+          </ul>
+
+          <div class="profile-links">
+            <a class="profile-link-btn" href="https://scholar.google.com/citations?user=Ud47b9UAAAAJ" target="_blank" rel="noopener noreferrer">
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 24a7 7 0 1 1 0-14 7 7 0 0 1 0 14zm0-24L0 9.5l4.838 3.94A8 8 0 0 1 12 9a8 8 0 0 1 7.162 4.44L24 9.5 12 0z"/></svg>
+              <span>Google Scholar</span>
+            </a>
+            <a class="profile-link-btn" href="https://github.com/npuhandsome" target="_blank" rel="noopener noreferrer">
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.57.1.78-.25.78-.55v-1.95c-3.2.7-3.87-1.54-3.87-1.54-.52-1.33-1.28-1.68-1.28-1.68-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.71 1.26 3.37.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.68 0-1.25.45-2.28 1.19-3.08-.12-.29-.52-1.46.11-3.04 0 0 .97-.31 3.18 1.18a11.1 11.1 0 0 1 5.78 0c2.21-1.49 3.18-1.18 3.18-1.18.63 1.58.23 2.75.11 3.04.74.8 1.19 1.83 1.19 3.08 0 4.41-2.69 5.39-5.25 5.67.41.36.78 1.06.78 2.14v3.17c0 .31.21.66.79.55A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"/></svg>
+              <span>GitHub</span>
+            </a>
+          </div>
+        </div>
+      </aside>
+
+      <!-- Right Main Content Column -->
+      <article class="content-column">
+        <!-- About Me -->
+        <section class="content-section content-section--intro" id="about-me">
+          <div class="section-heading">
+            <span class="section-heading__bar" aria-hidden="true"></span>
+            <h1>
+              <span class="lang-en">About Me</span>
+              <span class="lang-zh">关于我</span>
+            </h1>
+            <span class="section-heading__rule" aria-hidden="true"></span>
+          </div>
+
+          <div class="intro-body">
+            <div class="lang-en">
+              <p>
+                I am a Ph.D. student at the <a href="http://www.aiar.xjtu.edu.cn/" target="_blank" rel="noopener noreferrer">National Key Laboratory of Human-Machine Hybrid Augmented Intelligence</a>, Institute of Artificial Intelligence and Robotics (IAIR), Xi'an Jiaotong University (<a href="http://en.xjtu.edu.cn/" target="_blank" rel="noopener noreferrer">XJTU</a>), under the supervision of <a href="https://gr.xjtu.edu.cn/zeuslan/" target="_blank" rel="noopener noreferrer">Prof. Xuguang Lan</a>. Previously, I received my M.Eng. degree in Information &amp; Communication Engineering (2024) and B.Eng. degree in Information Engineering (2021) from Northwestern Polytechnical University (<a href="https://en.nwpu.edu.cn/" target="_blank" rel="noopener noreferrer">NWPU</a>).
+              </p>
+              <p>
+                My research focuses on <strong>Multimodal Spatial Representation</strong>, <strong>Embodied AI</strong>, and <strong>Physical AI</strong>. My work has been published at top-tier conferences including NeurIPS (Spotlight) and CoRL, and I serve as a reviewer for CVPR.
+              </p>
+            </div>
+
+            <div class="lang-zh">
+              <p>
+                我是西安交通大学（<a href="http://www.xjtu.edu.cn/" target="_blank" rel="noopener noreferrer">XJTU</a>）<a href="http://www.aiar.xjtu.edu.cn/" target="_blank" rel="noopener noreferrer">人机混合增强智能全国重点实验室</a>、人工智能与机器人研究所（IAIR）的博士在读研究生，导师为<a href="https://gr.xjtu.edu.cn/zeuslan/" target="_blank" rel="noopener noreferrer">兰旭光教授</a>。此前，我于 2021 年和 2024 年分别在西北工业大学（<a href="https://www.nwpu.edu.cn/" target="_blank" rel="noopener noreferrer">NWPU</a>）获得信息工程工学学士学位和信息与通信工程工学硕士学位。
+              </p>
+              <p>
+                我的研究方向聚焦于<strong>多模态空间表征</strong>、<strong>具身智能</strong>与 <strong>Physical AI</strong>。相关成果发表于 NeurIPS (Spotlight)、CoRL 等领域顶级会议，并担任 CVPR 审稿人。
+              </p>
+            </div>
+
+            <!-- Internship Callout Banner -->
+            <div class="intern-banner">
+              <div class="intern-banner__status">
+                <span class="status-dot" aria-hidden="true"></span>
+                <span class="lang-en">Open to Research Internships</span>
+                <span class="lang-zh">寻求研究实习机会</span>
+              </div>
+              <p class="intern-banner__text">
+                <span class="lang-en">Available for <strong>6+ months</strong> full-time research internships starting <strong>February 2027</strong> in <strong>Multimodal Foundation Models</strong>, <strong>World Models</strong>, and <strong>Embodied AI</strong>. Feel free to contact me at <a href="mailto:chenxinzhe1999@stu.xjtu.edu.cn">chenxinzhe1999@stu.xjtu.edu.cn</a>.</span>
+                <span class="lang-zh">寻求 <strong>2027 年 2 月起</strong>、可全职实习 <strong>6 个月以上</strong>的研究型实习岗位，聚焦<strong>多模态基础模型、世界模型、具身智能</strong>方向。欢迎通过邮件 <a href="mailto:chenxinzhe1999@stu.xjtu.edu.cn">chenxinzhe1999@stu.xjtu.edu.cn</a> 联系交流。</span>
+              </p>
+            </div>
+          </div>
+        </section>
+
+        <!-- News Timeline -->
+        <section class="content-section" id="news">
+          <div class="section-heading">
+            <span class="section-heading__bar" aria-hidden="true"></span>
+            <h1>
+              <span class="lang-en">News</span>
+              <span class="lang-zh">最新动态</span>
+            </h1>
+            <span class="section-heading__rule" aria-hidden="true"></span>
+          </div>
+
+          <ol class="timeline-list">
+            <li>
+              <span class="timeline-date">2026.09</span>
+              <div class="timeline-body">
+                <span class="lang-en">Two papers accepted by <strong>NeurIPS 2026</strong>: our co-first-author paper <a href="https://oasis-neurips.github.io/" target="_blank" rel="noopener noreferrer">OASIS</a> is selected as a <strong class="accent-spotlight">Spotlight</strong>, and <a href="https://affordsim-platform.github.io/AffordSim.io/" target="_blank" rel="noopener noreferrer">AffordSim</a> is accepted!</span>
+                <span class="lang-zh">两篇论文被 <strong>NeurIPS 2026</strong> 录用：共同第一作者（排第一）论文 <a href="https://oasis-neurips.github.io/" target="_blank" rel="noopener noreferrer">OASIS</a> 入选 <strong class="accent-spotlight">Spotlight</strong>，合作论文 <a href="https://affordsim-platform.github.io/AffordSim.io/" target="_blank" rel="noopener noreferrer">AffordSim</a> 被录用！</span>
+              </div>
+            </li>
+            <li>
+              <span class="timeline-date">2026.09</span>
+              <div class="timeline-body">
+                <span class="lang-en">One first-author paper <a href="https://paf-policy.github.io/" target="_blank" rel="noopener noreferrer">PAF</a> is accepted by <strong>CoRL 2026</strong>!</span>
+                <span class="lang-zh">第一作者论文 <a href="https://paf-policy.github.io/" target="_blank" rel="noopener noreferrer">PAF</a> 被机器人学习顶级会议 <strong>CoRL 2026</strong> 录用！</span>
+              </div>
+            </li>
+            <li>
+              <span class="timeline-date">2026.09</span>
+              <div class="timeline-body">
+                <span class="lang-en">Our team won <strong>First Prize</strong> in the 11th <em>Maker in China</em> Intelligent Bionic Robot Innovation &amp; Entrepreneurship Competition!</span>
+                <span class="lang-zh">作为核心研发成员，团队荣获第十一届<strong>“创客中国”智能仿生机器人中小企业创新创业大赛一等奖</strong>！</span>
+              </div>
+            </li>
+            <li>
+              <span class="timeline-date">2024.09</span>
+              <div class="timeline-body">
+                <span class="lang-en">Started my Ph.D. study at IAIR, Xi'an Jiaotong University.</span>
+                <span class="lang-zh">入学西安交通大学人工智能与机器人研究所（IAIR），开始人工智能博士阶段学习。</span>
+              </div>
+            </li>
+            <li>
+              <span class="timeline-date">2024.06</span>
+              <div class="timeline-body">
+                <span class="lang-en">Graduated with an M.Eng. degree from Northwestern Polytechnical University and was awarded Outstanding Graduate.</span>
+                <span class="lang-zh">毕业于西北工业大学获工学硕士学位，并获评优秀毕业生。</span>
+              </div>
+            </li>
+          </ol>
+        </section>
+
+        <!-- Selected Publications -->
+        <section class="content-section" id="publications">
+          <div class="section-heading">
+            <span class="section-heading__bar" aria-hidden="true"></span>
+            <h1>
+              <span class="lang-en">Selected Publications</span>
+              <span class="lang-zh">代表性论文</span>
+            </h1>
+            <span class="section-heading__rule" aria-hidden="true"></span>
+          </div>
+
+          <p class="section-caption">
+            <span class="lang-en">* Equal contribution, &dagger; Corresponding author. Click any figure to zoom in.</span>
+            <span class="lang-zh">* 共同第一作者，&dagger; 通讯作者。点击任意示意图可放大查看。</span>
+          </p>
+
+          <div class="pub-list">
+            <!-- Paper 1: OASIS -->
+            <article class="pub-card">
+              <div class="pub-card__media" data-lightbox="images/oasis.png" data-caption="OASIS: Architecture overview">
+                <img src="images/oasis.png" alt="OASIS Architecture Overview" loading="lazy">
+              </div>
+              <div class="pub-card__body">
+                <div class="pub-badges">
+                  <span class="venue-tag venue-tag--spotlight">NeurIPS 2026 &middot; Spotlight</span>
+                  <span class="role-tag">
+                    <span class="lang-en">Co-First Author</span>
+                    <span class="lang-zh">共同第一作者（排第一）</span>
+                  </span>
+                </div>
+                <h3 class="pub-title">OASIS: Observation-Action Space Alignment via SE(3) Trajectory Prediction for Robotic Manipulation</h3>
+                <p class="pub-authors">
+                  <b>Xinzhe Chen<sup>*</sup></b>, Sihua Ren<sup>*</sup>, Liqi Huang, Haowen Sun, Mingyang Li, Zeyang Liu, Xingyu Chen<sup>&dagger;</sup>, Xuguang Lan<sup>&dagger;</sup>
+                </p>
+                <p class="pub-tldr">
+                  <span class="lang-en">Aligns 3D-aware multimodal representations with the action space via camera-frame SE(3) end-effector trajectory prediction.</span>
+                  <span class="lang-zh">融合视觉语言特征与绝对深度构建三维表征，以相机坐标系下 SE(3) 末端轨迹预测对齐观测与动作空间。</span>
+                </p>
+                <div class="pub-links">
+                  <a href="https://arxiv.org/abs/2605.25829" target="_blank" rel="noopener noreferrer">Paper</a>
+                  <a href="https://oasis-neurips.github.io/" target="_blank" rel="noopener noreferrer">Project</a>
+                  <a href="https://github.com/npuhandsome/OASIS_NeurIPS" target="_blank" rel="noopener noreferrer">Code</a>
+                  <a href="https://huggingface.co/datasets/chenxinzhe0723/OASIS-Datasets" target="_blank" rel="noopener noreferrer">Datasets</a>
+                  <a href="https://huggingface.co/chenxinzhe0723/OASIS-Checkpoint" target="_blank" rel="noopener noreferrer">Checkpoints</a>
+                </div>
+              </div>
+            </article>
+
+            <!-- Paper 2: PAF -->
+            <article class="pub-card">
+              <div class="pub-card__media" data-lightbox="images/paf.png" data-caption="PAF: Overview of the Phase-Conditioned Affordance Field framework">
+                <img src="images/paf.png" alt="PAF Framework Overview" loading="lazy">
+              </div>
+              <div class="pub-card__body">
+                <div class="pub-badges">
+                  <span class="venue-tag venue-tag--corl">CoRL 2026</span>
+                  <span class="role-tag">
+                    <span class="lang-en">First Author</span>
+                    <span class="lang-zh">第一作者</span>
+                  </span>
+                </div>
+                <h3 class="pub-title">Phase-Conditioned Affordance Fields for SE(3)-Equivariant Visuomotor Policies</h3>
+                <p class="pub-authors">
+                  <b>Xinzhe Chen</b>, Liqi Huang, Sihua Ren, Haowen Sun, Mingyang Li, Zeyang Liu, Xingyu Chen<sup>&dagger;</sup>, Xuguang Lan<sup>&dagger;</sup>
+                </p>
+                <p class="pub-tldr">
+                  <span class="lang-en">Learns a self-supervised phase-conditioned point-cloud affordance field to anchor local geometry while preserving global SE(3) equivariance.</span>
+                  <span class="lang-zh">结合运动历史自监督学习阶段条件点云可供性场，以动态锚点兼顾局部交互聚焦与全局 SE(3) 等变性。</span>
+                </p>
+                <div class="pub-links">
+                  <a href="https://arxiv.org/abs/2610.17281" target="_blank" rel="noopener noreferrer">Paper</a>
+                  <a href="https://paf-policy.github.io/" target="_blank" rel="noopener noreferrer">Project</a>
+                  <a href="https://paf-policy.github.io/#summary-video" target="_blank" rel="noopener noreferrer">Video</a>
+                </div>
+              </div>
+            </article>
+
+            <!-- Paper 3: AffordSim -->
+            <article class="pub-card">
+              <div class="pub-card__media" data-lightbox="images/affordsim.png" data-caption="AffordSim: Overview of the affordance-aware data generator and benchmark">
+                <img src="images/affordsim.png" alt="AffordSim Overview" loading="lazy">
+              </div>
+              <div class="pub-card__body">
+                <div class="pub-badges">
+                  <span class="venue-tag venue-tag--neurips">NeurIPS 2026</span>
+                </div>
+                <h3 class="pub-title">AffordSim: A Scalable Data Generator and Benchmark for Affordance-Aware Robotic Manipulation</h3>
+                <p class="pub-authors">
+                  Mingyang Li<sup>*</sup>, Haofan Xu<sup>*</sup>, Haowen Sun<sup>*</sup>, <b>Xinzhe Chen</b>, Sihua Ren, Liqi Huang, Xinyang Sui, Chenyang Miao, Jiawei Ye, Qiongjie Cui, Xingyu Chen<sup>&dagger;</sup>, Zeyang Liu<sup>&dagger;</sup>, Xuguang Lan<sup>&dagger;</sup>
+                </p>
+                <p class="pub-tldr">
+                  <span class="lang-en">An open-vocabulary 3D affordance-driven simulation generator and benchmark spanning 50 tasks, 500+ objects, and 5 robot embodiments.</span>
+                  <span class="lang-zh">面向可供性关键操作的可扩展仿真数据生成框架与评测基准，覆盖 50 项任务、500+ 物体与 5 种机器人本体。</span>
+                </p>
+                <div class="pub-links">
+                  <a href="https://arxiv.org/abs/2604.11674" target="_blank" rel="noopener noreferrer">Paper</a>
+                  <a href="https://affordsim-platform.github.io/AffordSim.io/" target="_blank" rel="noopener noreferrer">Project</a>
+                  <a href="https://github.com/AffordSim-Platform/AffordSim" target="_blank" rel="noopener noreferrer">Code</a>
+                </div>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <!-- Education -->
+        <section class="content-section" id="education">
+          <div class="section-heading">
+            <span class="section-heading__bar" aria-hidden="true"></span>
+            <h1>
+              <span class="lang-en">Education</span>
+              <span class="lang-zh">教育背景</span>
+            </h1>
+            <span class="section-heading__rule" aria-hidden="true"></span>
+          </div>
+
+          <ul class="clean-list">
+            <li>
+              <div class="clean-list__main">
+                <div class="clean-list__title">
+                  <span class="lang-en"><strong>Xi'an Jiaotong University</strong> &mdash; Ph.D. in Artificial Intelligence</span>
+                  <span class="lang-zh"><strong>西安交通大学</strong> &mdash; 人工智能 · 工学博士</span>
+                </div>
+              </div>
+              <span class="date-chip">
+                <span class="lang-en">2024.09 – 2028.06 (Expected)</span>
+                <span class="lang-zh">2024.09 – 2028.06（预计）</span>
+              </span>
+            </li>
+            <li>
+              <div class="clean-list__main">
+                <div class="clean-list__title">
+                  <span class="lang-en"><strong>Northwestern Polytechnical University</strong> &mdash; M.Eng. in Information &amp; Communication Engineering</span>
+                  <span class="lang-zh"><strong>西北工业大学</strong> &mdash; 信息与通信工程 · 工学硕士</span>
+                </div>
+              </div>
+              <span class="date-chip">2021.09 – 2024.06</span>
+            </li>
+            <li>
+              <div class="clean-list__main">
+                <div class="clean-list__title">
+                  <span class="lang-en"><strong>Northwestern Polytechnical University</strong> &mdash; B.Eng. in Information Engineering</span>
+                  <span class="lang-zh"><strong>西北工业大学</strong> &mdash; 信息工程 · 工学学士</span>
+                </div>
+              </div>
+              <span class="date-chip">2017.09 – 2021.06</span>
+            </li>
+          </ul>
+        </section>
+
+        <!-- Honors & Awards -->
+        <section class="content-section" id="honors">
+          <div class="section-heading">
+            <span class="section-heading__bar" aria-hidden="true"></span>
+            <h1>
+              <span class="lang-en">Honors &amp; Awards</span>
+              <span class="lang-zh">荣誉奖项</span>
+            </h1>
+            <span class="section-heading__rule" aria-hidden="true"></span>
+          </div>
+
+          <ul class="clean-list">
+            <li>
+              <div class="clean-list__main">
+                <span class="lang-en"><strong>First Prize</strong>, 11th <em>Maker in China</em> Intelligent Bionic Robot Innovation &amp; Entrepreneurship Competition (Core Contributor)</span>
+                <span class="lang-zh"><strong>一等奖</strong>，第十一届“创客中国”智能仿生机器人中小企业创新创业大赛（核心研发）</span>
+              </div>
+              <span class="date-chip">2026.09</span>
+            </li>
+            <li>
+              <div class="clean-list__main">
+                <span class="lang-en"><strong>Outstanding Graduate Student (Master's)</strong>, Northwestern Polytechnical University</span>
+                <span class="lang-zh"><strong>优秀毕业生（硕士）</strong>，西北工业大学</span>
+              </div>
+              <span class="date-chip">2024</span>
+            </li>
+            <li>
+              <div class="clean-list__main">
+                <span class="lang-en"><strong>First-Class Academic Scholarship</strong> (2 consecutive years), Northwestern Polytechnical University</span>
+                <span class="lang-zh"><strong>硕士一等奖学金</strong>（研二、研三连续两年），西北工业大学</span>
+              </div>
+              <span class="date-chip">2022–2023, 2023–2024</span>
+            </li>
+            <li>
+              <div class="clean-list__main">
+                <span class="lang-en"><strong>Outstanding Undergraduate Graduate</strong>, Northwestern Polytechnical University</span>
+                <span class="lang-zh"><strong>优秀毕业生（本科）</strong>，西北工业大学</span>
+              </div>
+              <span class="date-chip">2021</span>
+            </li>
+          </ul>
+        </section>
+
+        <!-- Bottom Two-Column Bento: Academic Service & Hobbies -->
+        <section class="content-section" id="service">
+          <div class="bento-grid">
+            <div class="bento-card">
+              <div class="bento-card__label">
+                <span class="section-heading__bar" aria-hidden="true"></span>
+                <h2>
+                  <span class="lang-en">Academic Service</span>
+                  <span class="lang-zh">学术服务</span>
+                </h2>
+              </div>
+              <p class="bento-card__text">
+                <span class="lang-en"><strong>Conference Reviewer:</strong> IEEE/CVF Conference on Computer Vision and Pattern Recognition (<strong>CVPR</strong>)</span>
+                <span class="lang-zh"><strong>会议审稿人：</strong> IEEE/CVF 计算机视觉与模式识别会议（<strong>CVPR</strong>）</span>
+              </p>
+            </div>
+
+            <div class="bento-card" id="hobbies">
+              <div class="bento-card__label">
+                <span class="section-heading__bar" aria-hidden="true"></span>
+                <h2>
+                  <span class="lang-en">Hobbies</span>
+                  <span class="lang-zh">兴趣爱好</span>
+                </h2>
+              </div>
+              <div class="hobby-chips">
+                <span class="hobby-chip">
+                  <span class="lang-en">🏀 Basketball</span>
+                  <span class="lang-zh">🏀 篮球</span>
+                </span>
+                <span class="hobby-chip">
+                  <span class="lang-en">🎱 Billiards</span>
+                  <span class="lang-zh">🎱 台球</span>
+                </span>
+                <span class="hobby-chip">
+                  <span class="lang-en">🎤 Singing</span>
+                  <span class="lang-zh">🎤 唱歌</span>
+                </span>
+              </div>
+            </div>
+          </div>
+        </section>
+      </article>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="site-footer__inner">
+      <p class="site-footer__copy">
+        <span class="lang-en">&copy; 2026 Xinzhe Chen &middot; IAIR, Xi'an Jiaotong University</span>
+        <span class="lang-zh">&copy; 2026 陈鑫哲（Xinzhe Chen）&middot; 西安交通大学 IAIR</span>
+      </p>
+      <a class="back-to-top" href="#top">
+        <span class="lang-en">Back to top &uarr;</span>
+        <span class="lang-zh">返回顶部 &uarr;</span>
+      </a>
+    </div>
+  </footer>
+
+  <!-- Lightbox Modal for Paper Figures -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-hidden="true">
+    <button type="button" class="lightbox__close" id="lightbox-close" aria-label="Close image preview">&times;</button>
+    <div class="lightbox__content">
+      <img id="lightbox-img" src="" alt="">
+      <p id="lightbox-caption"></p>
+    </div>
+  </div>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
